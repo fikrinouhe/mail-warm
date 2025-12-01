@@ -1,0 +1,155 @@
+[2025-11-25 18:56:28] [worker] [INFO] Worker process started.
+[2025-11-25 18:56:29] [worker] [INFO] Worker instance worker_6925fbdda41b70.99530615 attempting to claim job #556
+[2025-11-25 18:56:30] [worker] [INFO] Successfully claimed job #556 of type 'process_inbox'.
+[2025-11-25 18:56:30] [worker] [INFO] Handling 'process_inbox' job #556
+[2025-11-25 18:56:30] [worker] [INFO] Fetching inbox 1000000001 for user 0.
+[2025-11-25 18:56:30] [worker] [INFO] Inbox 1000000001 fetched successfully for user 0.
+[2025-11-25 18:56:31] [worker] [INFO] IMAP connection successful for smithcurtislee290@gmail.com.
+[2025-11-25 18:56:31] [worker] [INFO] Fetching all folders to identify INBOX and Spam/Junk.
+[2025-11-25 18:56:31] [worker] [INFO] Inspecting folder: 'INBOX'
+[2025-11-25 18:56:31] [worker] [INFO] Inspecting folder: 'Processed-Replies'
+[2025-11-25 18:56:31] [worker] [INFO] Inspecting folder: '[Gmail]'
+[2025-11-25 18:56:31] [worker] [INFO] Inspecting folder: 'All Mail'
+[2025-11-25 18:56:31] [worker] [INFO] Inspecting folder: 'Drafts'
+[2025-11-25 18:56:31] [worker] [INFO] Inspecting folder: 'Important'
+[2025-11-25 18:56:31] [worker] [INFO] Inspecting folder: 'Sent Mail'
+[2025-11-25 18:56:31] [worker] [INFO] Inspecting folder: 'Spam'
+[2025-11-25 18:56:31] [worker] [INFO] Inspecting folder: 'Starred'
+[2025-11-25 18:56:31] [worker] [INFO] Inspecting folder: 'Trash'
+[2025-11-25 18:56:31] [worker] [INFO] Inspecting folder: 'instantly'
+[2025-11-25 18:56:31] [worker] [INFO] Searching folder 'Spam' for all UNSEEN messages for job #556
+[2025-11-25 18:56:32] [worker] [INFO] Found 1 unseen messages in folder 'Spam' for job #556
+[2025-11-25 18:56:32] [worker] [INFO] Processing message with UID 95 for job #556
+[2025-11-25 18:56:32] [worker] [INFO] --- Start Body of UID 95 ---
+mohamed
+
+I really appreciate your intention of my ID:Un0eJ7VW5Y
+--- End Body of UID 95 ---
+[2025-11-25 18:56:32] [worker] [INFO] Message UID 95 contains the required text. Proceeding to process.
+[2025-11-25 18:56:32] [worker] [INFO] Extracted warmup_id: Un0eJ7VW5Y from message UID 95
+[2025-11-25 18:56:32] [worker] [INFO] Searching for warmup_id Un0eJ7VW5Y in emails_log table.
+[2025-11-25 18:56:32] [worker] [INFO] Found matching entry in emails_log for warmup_id Un0eJ7VW5Y. Log ID: 31
+[2025-11-25 18:56:32] [worker] [INFO] Message found in 'Spam', moving to INBOX.
+[2025-11-25 18:56:34] [worker] [INFO] Attempting to set flag: \Seen for UID 1088
+[2025-11-25 18:56:35] [worker] [INFO] Successfully set flag: \Seen
+[2025-11-25 18:56:35] [worker] [INFO] Attempting to set flag: \Flagged for UID 1088
+[2025-11-25 18:56:35] [worker] [INFO] Successfully set flag: \Flagged
+[2025-11-25 18:56:35] [worker] [INFO] Updating received_count for inbox 1000000001
+[2025-11-25 18:56:35] [worker] [INFO] received_count updated successfully for inbox 1000000001.
+[2025-11-25 18:56:35] [worker] [INFO] Checking daily stats for original sender inbox_id: 1000000000
+[2025-11-25 18:56:36] [worker] [INFO] Found daily_warmup_stats for sender inbox_id: 1000000000. Data: {"scheduled_sends":3,"reply_count":0,"reply_rate_percentage":40}
+[2025-11-25 18:56:36] [worker] [INFO] Reply quota check for sender 1000000000: current replies = 0, target replies = 1
+[2025-11-25 18:56:36] [worker] [INFO] Scheduling reply job to be processed at 2025-11-25 20:25:08 UTC for warmup_id Un0eJ7VW5Y.
+[2025-11-25 18:56:37] [worker] [INFO] Successfully processed email and created reply job for warmup_id Un0eJ7VW5Y.
+[2025-11-25 18:56:37] [worker] [INFO] Searching folder 'INBOX' for all UNSEEN messages for job #556
+[2025-11-25 18:56:37] [worker] [INFO] Found 0 unseen messages in folder 'INBOX' for job #556
+[2025-11-25 18:56:37] [worker] [INFO] Job #556 completed successfully.
+[2025-11-25 18:56:38] [worker] [INFO] Worker process started.
+[2025-11-25 18:56:40] [worker] [INFO] No pending jobs found. Exiting.
+[2025-11-25 18:56:41] [worker] [INFO] Worker process started.
+[2025-11-25 18:56:41] [worker] [INFO] No pending jobs found. Exiting.
+[2025-11-25 18:56:42] [worker] [INFO] Worker process started.
+[2025-11-25 18:56:43] [worker] [INFO] No pending jobs found. Exiting.
+[2025-11-25 18:56:45] [worker] [INFO] Worker process started.
+[2025-11-25 18:57:55] [worker] [INFO] Worker process started.
+[2025-11-25 18:57:56] [worker] [INFO] Worker instance worker_6925fc34898895.55626049 attempting to claim job #566
+[2025-11-25 18:57:56] [worker] [INFO] Successfully claimed job #566 of type 'reply'.
+[2025-11-25 18:57:57] [worker] [INFO] Handling 'reply' job #566
+[2025-11-25 18:57:57] [worker] [INFO] Fetching inbox 1000000001 for user 0.
+[2025-11-25 18:57:57] [worker] [INFO] Inbox 1000000001 fetched successfully for user 0.
+[2025-11-25 18:57:57] [worker] [INFO] Sender inbox smithcurtislee290@gmail.com loaded for job #566.
+[2025-11-25 18:57:57] [worker] [INFO] Replying from 'smith curtis' to 'mohamed haniwi'.
+[2025-11-25 18:57:57] [worker] [INFO] Sending prompt to Cloudflare AI for job #566: You are "smith curtis", a professional assistant. Your task is to write a short, professional reply to an email from "mohamed haniwi". The reply must be addressed directly to "mohamed haniwi". Do not use any other name, even if other names appear in the email body. Your reply must be ready to send, without any extra commentary or subject lines.
+
+Here is the email from "mohamed haniwi":
+
+---
+mohamed
+---
+
+Now, write the reply to "mohamed haniwi".
+[2025-11-25 18:57:58] [worker] [INFO] Received raw API response from Cloudflare for job #566: {"result":{"response":"Dear Mohamed,\n\nThank you for your email. I'm happy to assist you with your inquiry. However, I don't see any specific questions or topics mentioned in your message. If you could provide more details about your query, I'll be more than happy to offer assistance.\n\nPlease feel free to provide any additional information you'd like to discuss, and I'll respond accordingly.\n\nBest regards,\nSmith Curtis","usage":{"prompt_tokens":158,"completion_tokens":81,"total_tokens":239}},"success":true,"errors":[],"messages":[]}
+[2025-11-25 18:57:58] [worker] [INFO] Extracted AI-generated text for job #566: Dear Mohamed,
+
+Thank you for your email. I'm happy to assist you with your inquiry. However, I don't see any specific questions or topics mentioned in your message. If you could provide more details about your query, I'll be more than happy to offer assistance.
+
+Please feel free to provide any additional information you'd like to discuss, and I'll respond accordingly.
+
+Best regards,
+Smith Curtis
+[2025-11-25 18:57:58] [worker] [INFO] Constructed final email body for job #566:
+Dear Mohamed,
+
+Thank you for your email. I'm happy to assist you with your inquiry. However, I don't see any specific questions or topics mentioned in your message. If you could provide more details about your query, I'll be more than happy to offer assistance.
+
+Please feel free to provide any additional information you'd like to discuss, and I'll respond accordingly.
+
+Best regards,
+Smith Curtis
+
+On Tue, Nov 25, 2025 at 6:57 PM wrote:
+> mohamed
+> 
+> I really appreciate your intention of my ID:Un0eJ7VW5Y
+[2025-11-25 18:57:59] [worker] [INFO] Email sent successfully via PHPMailer for job #566.
+[2025-11-25 18:58:00] [worker] [INFO] Updated emails_log status to 'replied' for log ID 31.
+[2025-11-25 18:58:00] [worker] [INFO] Incremented sent_count for replier inbox ID 1000000001.
+[2025-11-25 18:58:00] [worker] [INFO] Incremented reply_count for original sender inbox ID 1000000000.
+[2025-11-25 18:58:00] [worker] [INFO] Successfully sent reply for job #566.
+[2025-11-25 18:58:00] [worker] [INFO] Job #566 completed successfully.
+[2025-11-25 18:58:01] [worker] [INFO] Worker process started.
+[2025-11-25 18:58:03] [worker] [INFO] No pending jobs found. Exiting.
+[2025-11-25 18:58:04] [worker] [INFO] Worker process started.
+[2025-11-25 18:58:05] [worker] [INFO] No pending jobs found. Exiting.
+[2025-11-25 18:58:06] [worker] [INFO] Worker process started.
+[2025-11-25 18:58:07] [worker] [INFO] No pending jobs found. Exiting.
+[2025-11-25 18:58:08] [worker] [INFO] Worker process started.
+[2025-11-25 18:58:09] [worker] [INFO] No pending jobs found. Exiting.
+[2025-11-25 18:58:10] [worker] [INFO] Worker process started.
+[2025-11-25 18:58:11] [worker] [INFO] No pending jobs found. Exiting.
+[2025-11-25 18:58:12] [worker] [INFO] Worker process started.
+[2025-11-25 18:58:13] [worker] [INFO] No pending jobs found. Exiting.
+[2025-11-27 22:09:37] [app] [INFO] Application started.
+[2025-11-27 22:09:37] [app] [INFO] Database connection successful.
+[2025-11-27 22:09:37] [app] [INFO] Routing request to page: inboxes, ID: {null}
+[2025-11-27 22:09:37] [app] [INFO] Finding user by ID: 3
+[2025-11-27 22:09:37] [app] [INFO] User found with ID: 3
+[2025-11-27 22:09:37] [app] [INFO] Rendering view for page: inboxes
+[2025-11-27 22:09:37] [app] [INFO] Rendering inboxes page - start
+[2025-11-27 22:09:37] [app] [INFO] Getting all inboxes for user: 3
+[2025-11-27 22:09:37] [app] [INFO] Getting all inboxes for user 3
+[2025-11-27 22:09:37] [app] [INFO] Found 3 inboxes for user 3
+[2025-11-27 22:09:37] [app] [INFO] Got 3 inboxes.
+[2025-11-27 22:09:37] [app] [INFO] Inboxes found, including inboxes list view.
+[2025-11-27 22:09:37] [app] [INFO] Included inboxes list view.
+[2025-11-27 22:09:37] [app] [INFO] Rendering inboxes page - end
+[2025-11-27 22:09:39] [app] [INFO] Application started.
+[2025-11-27 22:09:39] [app] [INFO] Database connection successful.
+[2025-11-27 22:09:39] [app] [INFO] Routing request to page: toggle-inbox-status, ID: {null}
+[2025-11-27 22:09:39] [app] [INFO] Processing AJAX toggle-inbox-status request for inbox 1000000002 by user 3.
+[2025-11-27 22:09:39] [app] [INFO] Attempting to toggle inbox status for inbox 1000000002 by user 3.
+[2025-11-27 22:09:39] [app] [INFO] Fetching inbox 1000000002 for user 3.
+[2025-11-27 22:09:39] [app] [INFO] Inbox 1000000002 fetched successfully for user 3.
+[2025-11-27 22:09:39] [app] [INFO] Inbox status toggled successfully for inbox 1000000002 by user 3.
+[2025-11-27 22:09:41] [app] [INFO] Application started.
+[2025-11-27 22:09:41] [app] [INFO] Database connection successful.
+[2025-11-27 22:09:41] [app] [INFO] Routing request to page: toggle-inbox-status, ID: {null}
+[2025-11-27 22:09:41] [app] [INFO] Processing AJAX toggle-inbox-status request for inbox 1000000002 by user 3.
+[2025-11-27 22:09:41] [app] [INFO] Attempting to toggle inbox status for inbox 1000000002 by user 3.
+[2025-11-27 22:09:41] [app] [INFO] Fetching inbox 1000000002 for user 3.
+[2025-11-27 22:09:41] [app] [INFO] Inbox 1000000002 fetched successfully for user 3.
+[2025-11-27 22:09:41] [app] [INFO] Inbox status toggled successfully for inbox 1000000002 by user 3.
+[2025-11-27 23:21:31] [app] [INFO] Application started.
+[2025-11-27 23:21:31] [app] [INFO] Database connection successful.
+[2025-11-27 23:21:31] [app] [INFO] Routing request to page: inboxes, ID: {null}
+[2025-11-27 23:21:31] [app] [INFO] Finding user by ID: 3
+[2025-11-27 23:21:31] [app] [INFO] User found with ID: 3
+[2025-11-27 23:21:31] [app] [INFO] Rendering view for page: inboxes
+[2025-11-27 23:21:31] [app] [INFO] Rendering inboxes page - start
+[2025-11-27 23:21:31] [app] [INFO] Getting all inboxes for user: 3
+[2025-11-27 23:21:31] [app] [INFO] Getting all inboxes for user 3
+[2025-11-27 23:21:31] [app] [INFO] Found 3 inboxes for user 3
+[2025-11-27 23:21:31] [app] [INFO] Got 3 inboxes.
+[2025-11-27 23:21:31] [app] [INFO] Inboxes found, including inboxes list view.
+[2025-11-27 23:21:31] [app] [INFO] Included inboxes list view.
+[2025-11-27 23:21:31] [app] [INFO] Rendering inboxes page - end

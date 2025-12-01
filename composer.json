@@ -1,0 +1,11 @@
+{
+    "require": {
+        "phpmailer/phpmailer": "^7.0",
+        "webklex/php-imap": "~5.3.0"
+    },
+    "config": {
+        "platform": {
+            "php": "8.0.28"
+        }
+    }
+}
